@@ -20,4 +20,6 @@ At any rate, the struggle to define 'Greekness' in the age of nation-states is m
 
 ## Proportionality
 
-While the mod will add more content geared specifically towards a Greek experience, this should not make Greece an easy nation to play as. The buffs and advantages given by the mod should be proportional to Greece's historical place in the world  at the time, and the game should still remain a challenge. You are playing what is arguably an experimental nation-state that is barely a decade old after all. 
+While the mod will add more content geared specifically towards a Greek experience, this should not make Greece an easy nation to play as. The buffs and advantages given by the mod should be proportional to Greece's historical place in the world  at the time, and the game should still remain a challenge. 
+
+You are playing what is arguably an impoverished experimental nation-state that is barely a decade old at game start, after all. 
