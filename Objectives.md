@@ -1,6 +1,6 @@
 The Greece Improvement Project aims to add more flavour to players who like playing as Greece by introducing event chains, journal entries, and mechanics which immerse the player in the history of the modern Greek state in the formative early years of its existence. 
 
-In order to achieve this, the mod will follow a set of principles: historicity and plausibility. 
+In order to achieve this, the mod will follow a set of principles: historicity, plausibility, and proportionality. 
 
 ## Historicity
 
@@ -17,3 +17,7 @@ The mod will be divided into three rough historical periods of events:
 Victoria 3 is not a history simulator though. As a Paradox Interactive grand strategy game there is a big element of alt-history involved in playing it. The mod will allow alt-historical paths to emerge through the mod, but those will have to be plausible. This means: no Byzantine Empire. This may be controversial for some players, but as stated previously historicity is a big part of the mod. Greece restoring the Eastern Roman Empire in the 19th or 20th century is not a plausible historical event, even if Greece were a major world power. 
 
 At any rate, the struggle to define 'Greekness' in the age of nation-states is much more interesting than restoring Byzantium.
+
+## Proportionality
+
+While the mod will add more content geared specifically towards a Greek experience, this should not make Greece an easy nation to play as. The buffs and advantages given by the mod should be proportional to Greece's historical place in the world  at the time, and the game should still remain a challenge. You are playing what is arguably an experimental nation-state that is barely a decade old after all. 
