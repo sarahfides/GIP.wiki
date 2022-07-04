@@ -8,9 +8,9 @@ The history of Greece between 1836 and 1936 is full of revolutions, wars, and in
 
 The mod will be divided into three rough historical periods of events:
 
-1. The Era of Revolution (1836 - 1864)
-2. The Era of Stabilisation (1864 - 1909)
-3. The Era of Modernisation (1909 - 1936)
+1. Nation-building (1836 - 1864)
+2. Stabilisation (1864 - 1909)
+3. Modernisation (1909 - 1936)
 
 ## Plausibility
 
