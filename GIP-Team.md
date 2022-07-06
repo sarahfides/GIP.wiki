@@ -1,0 +1,1 @@
+GIP is currently in the early stages of development. The team currently consists of one team member: Michail (sarahfides). If you would like to join the team, then please drop Michail a message!
